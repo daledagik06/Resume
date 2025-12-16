@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        body {
+            margin: 40px;
+            font-family: Calibri, Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1;
+            max-width: 900px;
+            margin: 40px auto;
+            position: relative;
+            min-height: 100vh;
+        }
+        h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 14px;
+            margin: 8px 0;
+        }
+        .photo {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            width: 260px;
+            height: 280px;
+        }
+        .section {
+            margin-top: 20px;
+        }
+        .signature {
+            margin-top: 50px;
+            font-style: italic;
+            font-size: 16px;
+        }
+        u {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="images/myimage.jpg" alt="Prince Dale M. Sobreviñas" class="photo">
+
+    <h2>RESUME</h2>
+
+    <p>Name: Prince Dale M. Sobreviñas</p>
+    <p>Present Address: Laguna, Majayjay, Brgy. San Miguel, P. Zamora St. 223</p>
+    <p>Email Address: dalesobrevinas@gmail.com</p>
+    <p>Mobile Number: 09954017862</p>
+    <p>Facebook Name: Dale Sobrevinas</p>
+    <p>Date of Birth: September 30, 2006</p>
+    <p>Place of Birth: Dasmariñas, Cavite</p>
+    <p>Age: 19</p>
+    <p>Sex: Male</p>
+    <table>
+    <tr>
+      <td>Citizenship: Filipio</td>
+      <td> </td>
+      <td>Nationality: Phillipines</td>
+    </tr>
+    <tr>
+      <td>Weight: 53kg</td>
+      <td> </td>
+      <td>Height: 5 ft</td>
+    </tr>
+    </table>
+    <p>Civil Status: Single</p>
+    <p>Occupation: Student</p>
+
+    <div class="section">
+        <p>Father's Name: Teodoro E. Sobreviñas          Occupation: Programmer</p>
+        <p>Mother's Name: Cecille M. Sobreviñas          Occupation: Psychologist</p>
+        <p>Person to be contacted in case of emergency: Teodoro E. Sobreviñas</p>
+        <p>Contact Number: 0991-636-5459</p>
+    </div>
+
+    <div class="section">
+        <h2>EDUCATIONAL BACKGROUND</h2>
+        <p>Elementary: Majayjay Elementary School          Year Graduated: S.Y. 2011 — 2018</p>
+        <p>High School: Sta. Catalina Integrated National High School          Year Graduated: S.Y. 2018 — 2023</p>
+        <p>Vocational: TVL - Electrical Installation and Maintenance          Year Graduated: S.Y. 2023 — 2025</p>
+        <p>College: BSCS—DS          Year Graduated: S.Y. 2025 — 2029 (Ongoing)</p>
+        <p>Degree Received: N/A</p>
+    </div>
+
+    <div class="section">
+        <p>Special Skills: Web Developing, Web Designing, Automation, Data Entry with Word or Excel, Electrical Installation</p>
+    </div>
+
+    <div class="section">
+        <h2>EMPLOYMENT RECORD</h2>
+        <p>Company Name: Work Immersion at MENRO (SHS - SCINHS)</p>
+        <p>Position: Assistant / Encoder          From: 2025          To: 2025</p>
+
+        <p>Company Name: Amazon Part-time Affiliate</p>
+        <p>Position: Assistant / Encoder          From: 2025          To: 2025</p>
+    </div>
+
+    <div class="signature">
+        <p>I hereby certify that the above information is true and correct to the best of my knowledge and belief.</p>
+        <u>PRINCE DALE M. SOBREVIÑAS</u>
+        <p>SIGNATURE OVER PRINTED NAME</p>
+    </div>
+
+</body>
+</html>
